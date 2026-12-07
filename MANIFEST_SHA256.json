@@ -1,0 +1,18 @@
+{
+  ".gitattributes": "e68d8fa8de3dda6a75d12524d5d2061fafb3a8bd94e783640d6cc66ffbbfb0b9",
+  ".gitignore": "1e7a87a502c0dfa615160b19d09af76c78005f5f6c38dd6f7b6cd1a17a205037",
+  "dist/app.js": "024ebe4b8f90a477b8d11e2dccacd78c1a8f7ab942ac93b5a22799811954e055",
+  "dist/assets/FONT-LICENSE.txt": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d",
+  "dist/assets/fonts.js": "88d2e37801fe28b726741f608bd2a7f14a01c44d284efb9d91f43ca7a5d2c886",
+  "dist/assets/JSPDF-LICENSE.txt": "dc388ec35ff463288cdde3588a36fd4ed12a45deff053243b37309acc9ef583b",
+  "dist/assets/jspdf.umd.min.js": "e6551fcdc32f09d6853b2c5126d18d01d9447e0da618a41a11ebeee0f6c20d54",
+  "dist/assets/Vera.ttf": "c4c45690b345435b2cba52ecabe275f05e49b389b39fe68ad03afbb551288d3d",
+  "dist/assets/VeraBd.ttf": "cc037385e4d55bfde89b13e03091ee93bf40c0c52ddd391ff031ab276f13b8e9",
+  "dist/cv-core.js": "beabf90ccb7f240760d5349f761ea63513b3de5f0cbf7adc67145c7b7768d536",
+  "dist/index.html": "40b4a20c5ff0bb423338d19de97515cffac95e868bb0c59bb19dcbccedc894fe",
+  "dist/styles.css": "756575898f52e8cb374c5646fc33f8ed1c28fd04ac29e803178782ef78feb535",
+  "INICIAR_CV.cmd": "d3f029c2980a5b87c527d571434f83d09c241d116f70b2f2097145d6e12aa397",
+  "README.md": "269b32a6474b1b5f3b03a3f6db0bed99709fd19d2ce58fcdd698fc3cd3d06e15",
+  "servidor_local.py": "c8147ea289ecfda0abbd27a13eef3198758edc368285653dffbaaa2d35839313",
+  "verificar_integridad.py": "b9d48676bdf60d4e9d54663bbaec6a2c758bdc0c066130d162b2e635d12623a3"
+}
